@@ -1,9 +1,9 @@
 <div align="center">
 
 # Hi, I'm Moaz Adam 👋
-### Full-Stack Web Developer · Next.js, TypeScript & Python
+### Full-Stack Web Developer · Next.js, TypeScript, PostgreSQL & Python
 
-I build fast, secure, and user-centric web applications — from responsive Arabic/English (`RTL / LTR`) interfaces to REST APIs, relational databases, and production deployment.
+I build fast, secure, and production-ready web applications — from bilingual Arabic/English (`RTL / LTR`) interfaces and SEO-optimized storefronts to enterprise management systems with Row-Level Security, background workers, and automated testing.
 
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/201017503813)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:moaasadam3@gmail.com)
@@ -13,11 +13,11 @@ I build fast, secure, and user-centric web applications — from responsive Arab
 ---
 
 ### 💻 What I Build
-- **E-Commerce & Ordering Platforms:** Full-stack online stores and restaurant/QR ordering systems with admin dashboards, cloud media storage, and order management.
-- **Booking & Business Systems:** Appointment scheduling platforms, mini-CRMs, and custom internal dashboards designed for real business workflows.
-- **High-Converting Landing Pages:** Fast, mobile-first marketing and corporate websites focused on clean UI/UX and conversion.
-- **Bilingual (`AR / EN`) & `RTL / LTR` Experiences:** Seamless multi-language interfaces crafted with React, Next.js, and Tailwind CSS.
-- **Backend, Auth & Databases:** REST APIs, PostgreSQL schema design with Prisma ORM, Google One Tap / OAuth, and 2FA-secured admin portals.
+- **Enterprise & Management Systems:** End-to-end business platforms (clients, contracts, HR, assets, compliance, tasks, and invoicing) backed by **PostgreSQL Row-Level Security (`FORCE RLS`)**, `pg-boss` background workers, and PDF/Excel reporting.
+- **E-Commerce & Booking Platforms:** Full-stack online stores and real-time appointment scheduling engines with transactional double-booking prevention, geofenced delivery, and 2FA-secured admin dashboards.
+- **Technical SEO & GEO (AI-Search Optimization):** Deterministic bilingual URL routing, `hreflang`/canonical tags, JSON-LD (`Schema.org`) structured data, dynamic `sitemap.xml`, `robots.txt`, `llms.txt`, and WebP media optimization.
+- **Bilingual (`AR / EN`) & `RTL / LTR` Experiences:** Seamless multi-language interfaces crafted with Next.js (App Router), `next-intl`, React, and Tailwind CSS v4.
+- **Security, Auth & Quality Assurance:** Google OAuth, Better Auth, TOTP & Email OTP 2FA, field-level encryption, rate limiting, and automated testing with **Vitest** and **Playwright**.
 
 ---
 
@@ -32,20 +32,37 @@ I build fast, secure, and user-centric web applications — from responsive Arab
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 
-**Backend, Database & Tools**  
+**Backend, Database & Storage**  
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![REST APIs](https://img.shields.io/badge/REST_APIs-02569B?style=flat-square&logo=fastapi&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
+![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=flat-square&logo=cloudinary&logoColor=white)
+
+**Testing, DevOps & Deployment**  
+![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 ---
 
 ### 📌 Featured Projects
+
+- **🏢 Nezam — نظام** ([Live Demo](https://nezam-management.vercel.app) · [Repo](https://github.com/MoaazAdam/nezam))  
+  Bilingual (`AR / EN`) enterprise **Client, Contract, HR, Asset, Request, Task, Compliance & Invoice Management System** built with Next.js 16, TypeScript, PostgreSQL 17 (`FORCE RLS`), Prisma 7, Better Auth (TOTP 2FA), `pg-boss` background workers, Playwright PDF exports, and ExcelJS.
+
 - **🛍️ Rawnaq — رَونق** ([Live Demo](https://rawnaq-store.vercel.app) · [Repo](https://github.com/MoaazAdam/rawnaq-store))  
-  Bilingual (`AR / EN`) full-stack e-commerce platform built with Next.js 15, TypeScript, Prisma, PostgreSQL & Cloudinary — featuring Google One Tap authentication, account-linked orders, and a 2FA-secured admin dashboard.
+  Bilingual (`AR / EN`) full-stack e-commerce platform built with Next.js 15, TypeScript, Prisma, PostgreSQL & Cloudinary — featuring Google Auth (OAuth 2.0), account-linked orders, geofenced checkout, a 2FA Email OTP admin dashboard, and full **SEO & GEO** (canonical/`hreflang` routing, JSON-LD, dynamic `sitemap.xml`, `robots.txt`, and `/llms.txt`).
+
+- **🏥 Shifaa Medical Center — مركز شفاء الطبي** ([Live Demo](https://shifaa-clinic-demo.vercel.app) · [Repo](https://github.com/MoaazAdam/Shifaa-clinic))  
+  Bilingual (`AR / EN`) medical clinic **Appointment Booking & Reception Management System** built with Next.js 15, TypeScript, Prisma, PostgreSQL & Vitest — featuring a real-time slot engine with database-level double-booking prevention, Google-authenticated patient booking/rescheduling, and a 2FA-secured admin & reception portal.
+
+- **🏛️ Adam Estates — آدم إستيتس** ([Live Demo](https://adam-estates.vercel.app) · [Repo](https://github.com/MoaazAdam/adam-estates))  
+  Pure RTL Arabic luxury real estate landing page built with semantic HTML5, CSS3 & Vanilla ES6+ JavaScript — featuring an interactive unit showcase, real-time installment calculator, client-side validated booking form, **single-page SEO & GEO** (`JSON-LD @graph`, `sitemap.xml`, `robots.txt`, `llms.txt`), and WebP `<picture>` optimization.
 
 ---
 
