@@ -61,8 +61,8 @@ I build fast, secure, and production-ready web applications — from bilingual A
 - **🏥 Shifaa Medical Center — مركز شفاء الطبي** ([Live Demo](https://shifaa-clinic-demo.vercel.app) · [Repo](https://github.com/MoaazAdam/Shifaa-clinic))  
   Bilingual (`AR / EN`) medical clinic **Appointment Booking & Reception Management System** built with Next.js 15, TypeScript, Prisma, PostgreSQL & Vitest — featuring a real-time slot engine with database-level double-booking prevention, Google-authenticated patient booking/rescheduling, and a 2FA-secured admin & reception portal.
 
-- **🏛️ Adam Estates — آدم إستيتس** ([Live Demo](https://adam-estates.vercel.app) · [Repo](https://github.com/MoaazAdam/adam-estates))  
-  Pure RTL Arabic luxury real estate landing page built with semantic HTML5, CSS3 & Vanilla ES6+ JavaScript — featuring an interactive unit showcase, real-time installment calculator, client-side validated booking form, **single-page SEO & GEO** (`JSON-LD @graph`, `sitemap.xml`, `robots.txt`, `llms.txt`), and WebP `<picture>` optimization.
+- **🏛️ Adam Estates** ([Live Demo](https://adam-estates.vercel.app) · [Repo](https://github.com/MoaazAdam/adam-estates))  
+  Luxury real estate landing page built with semantic HTML5, CSS3 & Vanilla ES6+ JavaScript (`LTR`) — featuring an interactive unit showcase, real-time installment calculator, client-side validated booking form, **single-page SEO & GEO** (`JSON-LD @graph`, `sitemap.xml`, `robots.txt`, `llms.txt`), and WebP `<picture>` optimization.
 
 ---
 
