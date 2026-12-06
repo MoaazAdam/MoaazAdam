@@ -5,6 +5,7 @@
 
 I build fast, secure, and production-ready web applications — from bilingual Arabic/English (`RTL / LTR`) interfaces and SEO-optimized storefronts to enterprise management systems with Row-Level Security, background workers, and automated testing.
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-0F5E59?style=for-the-badge&logo=vercel&logoColor=white)](https://moazadam.vercel.app)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/201017503813)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:moaasadam3@gmail.com)
 
@@ -51,6 +52,7 @@ I build fast, secure, and production-ready web applications — from bilingual A
 ---
 
 ### 📌 Featured Projects
+> Browse all projects, interactive previews, and architecture highlights on my **[Portfolio Website](https://moazadam.vercel.app)** ([Repo](https://github.com/MoaazAdam/moazadam)).
 
 - **🏢 Nezam — نظام** ([Live Demo](https://nezam-management.vercel.app) · [Repo](https://github.com/MoaazAdam/nezam))  
   Bilingual (`AR / EN`) enterprise **Client, Contract, HR, Asset, Request, Task, Compliance & Invoice Management System** built with Next.js 16, TypeScript, PostgreSQL 17 (`FORCE RLS`), Prisma 7, Better Auth (TOTP 2FA), `pg-boss` background workers, Playwright PDF exports, and ExcelJS.
@@ -67,4 +69,4 @@ I build fast, secure, and production-ready web applications — from bilingual A
 ---
 
 ### 🤝 Get in Touch
-Looking to collaborate on a project or build a custom web application? Feel free to reach out via **WhatsApp** or **Email**.
+Looking to collaborate on a project or build a custom web application? Explore my **[Portfolio](https://moazadam.vercel.app)** or reach out directly via **WhatsApp** or **Email**.
